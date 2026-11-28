@@ -1,0 +1,14 @@
+# IntelliJ
+.idea/
+*.iml
+
+# Build files
+target/
+out/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
